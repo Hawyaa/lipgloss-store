@@ -1,0 +1,228 @@
+.profile {
+    padding: 4rem 0;
+    background: var(--gradient-base-background-1);
+    min-height: 100vh;
+  }
+  
+  .profile__container {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  
+  .profile__back-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: none;
+    border: none;
+    color: #666;
+    cursor: pointer;
+    font-size: 0.9rem;
+    margin-bottom: 2rem;
+    transition: color 0.3s ease;
+  }
+  
+  .profile__back-btn:hover {
+    color: var(--gradient-base-accent-1);
+  }
+  
+  .profile__header {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 3rem;
+    padding: 2rem;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  }
+  
+  .profile__avatar {
+    width: 80px;
+    height: 80px;
+    background: var(--gradient-base-accent-2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--gradient-base-accent-1);
+  }
+  
+  .profile__info {
+    flex: 1;
+  }
+  
+  .profile__name {
+    font-family: var(--font-heading-family);
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    color: rgb(var(--color-base-text));
+  }
+  
+  .profile__email {
+    color: #666;
+    margin-bottom: 0.5rem;
+  }
+  
+  .profile__member-since {
+    color: #999;
+    font-size: 0.9rem;
+  }
+  
+  .profile__edit-btn {
+    padding: 0.75rem 1.5rem;
+    background: transparent;
+    color: var(--gradient-base-accent-1);
+    border: 2px solid var(--gradient-base-accent-1);
+    border-radius: 25px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .profile__edit-btn:hover {
+    background: var(--gradient-base-accent-1);
+    color: white;
+  }
+  
+  .profile__form {
+    background: #fff;
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    margin-bottom: 3rem;
+  }
+  
+  .form__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+  }
+  
+  .form__group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .form__group.full-width {
+    grid-column: 1 / -1;
+  }
+  
+  .form__group label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 600;
+    color: rgb(var(--color-base-text));
+    font-size: 0.9rem;
+  }
+  
+  .form__group input {
+    padding: 1rem;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+  }
+  
+  .form__group input:focus {
+    border-color: var(--gradient-base-accent-1);
+    outline: none;
+  }
+  
+  .form__group input:disabled {
+    background: #f8f8f8;
+    color: #666;
+    cursor: not-allowed;
+  }
+  
+  .profile__save-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 1rem 2rem;
+    background: var(--gradient-base-accent-1);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .profile__save-btn:hover:not(:disabled) {
+    background: #e0459a;
+    transform: translateY(-2px);
+  }
+  
+  .profile__save-btn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    transform: none;
+  }
+  
+  .profile__stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+  }
+  
+  .stat-card {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    text-align: center;
+    transition: transform 0.3s ease;
+  }
+  
+  .stat-card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .stat-card h3 {
+    font-family: var(--font-heading-family);
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    color: rgb(var(--color-base-text));
+  }
+  
+  .stat-number {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--gradient-base-accent-1);
+    margin-bottom: 0.5rem;
+  }
+  
+  .stat-date {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--gradient-base-accent-1);
+    margin-bottom: 0.5rem;
+  }
+  
+  .stat-card p {
+    color: #666;
+    margin: 0;
+    font-size: 0.9rem;
+  }
+  
+  @media (max-width: 768px) {
+    .profile__header {
+      flex-direction: column;
+      text-align: center;
+      gap: 1.5rem;
+    }
+    
+    .form__grid {
+      grid-template-columns: 1fr;
+    }
+    
+    .profile__stats {
+      grid-template-columns: 1fr;
+    }
+  }

@@ -1,0 +1,155 @@
+.home {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+/* Carousel Section */
+.carousel-section {
+  width: 100vw;
+  height: 100vh;
+  margin-bottom: 2rem; /* Gap between carousel and images */
+}
+
+/* Images Section */
+.images-section {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem; /* Gap between the two images */
+  padding: 0 2rem; /* Optional side padding */
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.image-item, .video-item {
+  width: 100%;
+  height: 80vh; /* Adjust height as needed */
+  border-radius: 10px; /* Optional rounded corners */
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1); /* Optional shadow */
+  position: relative;
+}
+
+.image-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Text Overlay Styles */
+.text-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.3); /* Semi-transparent overlay */
+  color: white;
+  padding: 2rem;
+}
+
+.overlay-title {
+  font-size: 3.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.overlay-subtitle {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+  max-width: 600px;
+}
+
+.shop-button {
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.shop-button:hover {
+  background: white;
+  color: black;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.video-item iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .carousel-section {
+    height: 70vh;
+    margin-bottom: 1.5rem;
+  }
+  
+  .images-section {
+    gap: 1.5rem;
+    padding: 0 1rem;
+  }
+  
+  .image-item, .video-item {
+    height: 60vh;
+  }
+  
+  .overlay-title {
+    font-size: 2.5rem;
+  }
+  
+  .overlay-subtitle {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .carousel-section {
+    height: 60vh;
+    margin-bottom: 1rem;
+  }
+  
+  .images-section {
+    gap: 1rem;
+  }
+  
+  .image-item, .video-item {
+    height: 50vh;
+  }
+  
+  .overlay-title {
+    font-size: 2rem;
+  }
+  
+  .overlay-subtitle {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .shop-button {
+    padding: 10px 25px;
+    font-size: 1rem;
+  }
+  
+  .text-overlay {
+    padding: 1rem;
+  }
+}

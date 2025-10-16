@@ -1,0 +1,59 @@
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Assistant:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Colors */
+  --color-base-text: 0, 0, 0;
+  --color-base-background-1: 255, 212, 237;
+  --color-base-background-2: 243, 243, 243;
+  --color-base-accent-1: 255, 83, 183;
+  --color-base-accent-2: 255, 212, 237;
+  --color-base-solid-button-labels: 255, 255, 255;
+  
+  /* Gradients */
+  --gradient-base-background-1: #ffd4ed;
+  --gradient-base-background-2: #f3f3f3;
+  --gradient-base-accent-1: #ffd4ed;
+  --gradient-base-accent-2: #ffd4ed;
+  
+  /* Fonts */
+  --font-body-family: 'Oswald', sans-serif;
+  --font-heading-family: 'Assistant', sans-serif;
+  --font-body-scale: 1.0;
+  --font-heading-scale: 1.0;
+  
+  /* Spacing */
+  --page-width: 120rem;
+  --page-width-margin: 0rem;
+  
+  /* Cards */
+  --card-corner-radius: 0.0rem;
+  --card-border-width: 0.0rem;
+  --card-shadow-opacity: 0.0;
+  
+  /* Badges */
+  --badge-corner-radius: 4.0rem;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body-family);
+  font-size: calc(var(--font-body-scale) * 62.5%);
+  line-height: 1.6;
+  color: rgb(var(--color-base-text));
+  background: var(--gradient-base-background-1);
+}
+
+.gradient {
+  background: linear-gradient(135deg, var(--gradient-base-accent-2) 0%, var(--gradient-base-accent-1) 100%);
+}
+
+/* Selection */
+::selection {
+  background-color: rgba(var(--color-base-text), 0.2);
+}

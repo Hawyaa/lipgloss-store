@@ -1,0 +1,129 @@
+.about {
+  padding: 4rem 0;
+}
+
+.about__hero {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.about__title {
+  font-family: var(--font-heading-family);
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: rgb(var(--color-base-text));
+}
+
+.about__subtitle {
+  font-size: 1.2rem;
+  color: #666;
+}
+
+.about__content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+  margin-bottom: 4rem;
+}
+
+.about__text h2 {
+  font-family: var(--font-heading-family);
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: rgb(var(--color-base-text));
+}
+
+.about__text p {
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  color: #666;
+}
+
+.about__image img {
+  width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.about__values {
+  margin-bottom: 4rem;
+}
+
+.about__values h2 {
+  font-family: var(--font-heading-family);
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 3rem;
+  color: rgb(var(--color-base-text));
+}
+
+.values__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.value {
+  text-align: center;
+  padding: 2rem;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.value__icon {
+  margin-bottom: 1rem;
+  color: var(--gradient-base-accent-1);
+}
+
+.value h3 {
+  font-family: var(--font-heading-family);
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  color: rgb(var(--color-base-text));
+}
+
+.value p {
+  color: #666;
+  line-height: 1.6;
+}
+
+.about__stats {
+  background: linear-gradient(135deg, var(--gradient-base-accent-2) 0%, var(--gradient-base-accent-1) 100%);
+  padding: 4rem 2rem;
+  border-radius: 15px;
+}
+
+.stats__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  text-align: center;
+}
+
+.stat__number {
+  font-family: var(--font-heading-family);
+  font-size: 3rem;
+  font-weight: 700;
+  color: rgb(var(--color-base-text));
+  margin-bottom: 0.5rem;
+}
+
+.stat__label {
+  font-size: 1.1rem;
+  color: rgb(var(--color-base-text));
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+  .about__content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .about__title {
+    font-size: 2.5rem;
+  }
+}

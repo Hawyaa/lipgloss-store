@@ -1,0 +1,159 @@
+.login {
+  background: #ffd4ed;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login__container {
+  width: 100%;
+  max-width: 500px;
+}
+
+.login__card {
+  background: #ffe1f0;
+  padding: 3rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.login__header h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  color: #000;
+}
+
+.login__header p {
+  color: #555;
+  font-size: 1rem;
+  margin-bottom: 2rem;
+}
+
+.form__group {
+  text-align: left;
+}
+
+.form__group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+  color: #333;
+}
+
+.input__wrapper {
+  position: relative;
+  margin-bottom: 1.5rem;
+}
+
+.input-icon {
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #999;
+}
+
+.input__wrapper input {
+  width: 100%;
+  padding: 1rem 1rem 1rem 3rem;
+  border: 1px solid #555;
+  border-radius: 8px;
+  background: transparent;
+  font-size: 1rem;
+}
+
+.input__wrapper input:focus {
+  outline: none;
+  border-color: #ff53b7;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #999;
+}
+
+.password-toggle:hover {
+  color: #ff53b7;
+}
+
+.login__btn {
+  background-color: #ff53b7;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 1rem;
+  width: 100%;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login__btn:hover {
+  background-color: #ff3da4;
+}
+
+.login__footer {
+  margin-top: 2rem;
+}
+
+.toggle-form {
+  background: none;
+  border: none;
+  color: #ff53b7;
+  font-weight: 600;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.login__divider {
+  margin: 2rem 0;
+  position: relative;
+  text-align: center;
+}
+
+.login__divider::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 1px;
+  background: #f3a7d4;
+}
+
+.login__divider span {
+  background: #ffe1f0;
+  padding: 0 1rem;
+  color: #555;
+}
+
+.social-login {
+  display: flex;
+  gap: 1rem;
+}
+
+.social-btn {
+  flex: 1;
+  border: 1px solid #999;
+  background: white;
+  border-radius: 5px;
+  padding: 0.8rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.social-btn:hover {
+  border-color: #ff53b7;
+}
